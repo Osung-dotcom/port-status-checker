@@ -17,4 +17,4 @@ Never scan systems you do not own or have no permission to test.
 
 ## How to Run
 ```bash
-python port_checker.py
+python port_checker.
